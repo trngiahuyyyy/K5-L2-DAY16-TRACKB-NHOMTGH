@@ -1,0 +1,39 @@
+blind_id,sample_id,image_id,file_name,verified,notes
+BR-01,coco-000000144300,144300,000000144300.jpg,false,Xe mô tô đua dựng trưng bày trên chân chống
+BR-02,coco-000000312421,312421,000000312421.jpg,false,Vali đặt trên bàn ngoài phố xe máy đỗ phía sau không chở đôi
+BR-03,coco-000000296649,296649,000000296649.jpg,true,Ít nhất 2 xe máy trên phố thấy rõ mỗi xe có 2 người ngồi cùng trên 1 xe
+BR-04,coco-000000181542,181542,000000181542.jpg,false,Xe tiền cảnh 1 người lái xe phía sau bị che khuất thân xe không xác minh rõ chở đôi
+BR-05,coco-000000226662,226662,000000226662.jpg,false,Xe mô tô trưng bày không người lái
+BR-06,coco-000000194875,194875,000000194875.jpg,false,Dãy xe mô tô đỗ trước quán bar khách ngồi bàn ăn phía sau
+BR-07,coco-000000467511,467511,000000467511.jpg,false,2 người đội mũ bảo hiểm đứng hai bên xe mô tô tại trạm xăng không ngồi trên xe
+BR-08,coco-000000136715,136715,000000136715.jpg,false,1 cảnh sát lái mô tô một mình trong đoàn diễu hành đám đông đứng ven đường
+BR-09,coco-000000336232,336232,000000336232.jpg,false,1 người lái xe máy một mình phía sau là thùng đồ đen
+BR-10,coco-000000139099,139099,000000139099.jpg,false,1 người lái xe tay ga chở chó phía trước không có người thứ 2 ngồi cùng xe
+BR-11,coco-000000480021,480021,000000480021.jpg,false,Tranh vẽ minh họa cổ điển không phải ảnh người thật trên đường phố
+BR-12,coco-000000044590,44590,000000044590.jpg,false,Nhóm người dừng tụ tập ven đường mỗi xe chỉ có tối đa 1 người ngồi
+BR-13,coco-000000226802,226802,000000226802.jpg,false,Quảng trường rộng xe máy quá xa và mờ không xác minh rõ 2 người cùng xe
+BR-14,coco-000000446651,446651,000000446651.jpg,true,Người đàn ông lái xe máy chở bé gái ngồi sau cùng đội mũ bảo hiểm trên đường phố
+BR-15,coco-000000033854,33854,000000033854.jpg,false,Xe mô tô đỗ ở quảng trường cạnh ô tô cổ không có người chở đôi
+BR-16,coco-000000178982,178982,000000178982.jpg,false,2 xe máy riêng biệt dừng đèn đỏ ban đêm mỗi xe 1 người lái
+BR-17,coco-000000146667,146667,000000146667.jpg,false,1 người đứng mở cốp xe tay ga đang đỗ
+BR-18,coco-000000143556,143556,000000143556.jpg,false,Đoàn mô tô chạy nối đuôi nhau không xác minh rõ 2 người trên cùng 1 xe do bị che khuất
+BR-19,coco-000000461751,461751,000000461751.jpg,false,1 người lái mô tô một mình chạy ngang ô tô
+BR-20,coco-000000210394,210394,000000210394.jpg,true,Xe tay ga trắng bên trái xe buýt trên đường phố thấy rõ 2 người ngồi cùng trên 1 xe
+BR-21,coco-000000226154,226154,000000226154.jpg,true,Xe máy bên trái xe buýt xanh trên đường thấy rõ 2 người ngồi cùng 1 xe
+BR-22,coco-000000457884,457884,000000457884.jpg,false,Trẻ em chơi bóng chày trên sân không có xe máy
+BR-23,coco-000000314251,314251,000000314251.jpg,true,Xe scooter màu vàng góc trái dưới thấy rõ 2 người đi cùng 1 xe trên đường phố
+BR-24,coco-000000308631,308631,000000308631.jpg,false,Xe mô tô cổ trưng bày không người lái
+BR-25,coco-000000192699,192699,000000192699.jpg,false,2 người bên 2 xe địa hình riêng biệt trong rừng
+BR-26,coco-000000507667,507667,000000507667.jpg,false,Tượng bò trên vỉa hè cạnh xe mô tô cảnh sát đỗ không người ngồi
+BR-27,coco-000000142585,142585,000000142585.jpg,true,Xe máy dừng đèn đỏ trên phố thấy rõ nam lái trước và nữ mặc sari vàng ngồi sau
+BR-28,coco-000000291634,291634,000000291634.jpg,false,Hàng xe mô tô và xe đạp dựng đỗ trên vỉa hè không có người ngồi
+BR-29,coco-000000292456,292456,000000292456.jpg,false,Áp phích quảng cáo trong tủ kính cửa hàng không phải ảnh người thật trên đường
+BR-30,coco-000000038829,38829,000000038829.jpg,false,2 học sinh chở nhau trên xe đạp; xe tay ga bên cạnh chỉ có 1 người lái
+BR-31,coco-000000246963,246963,000000246963.jpg,false,5 xe mô tô dừng tại biển STOP nhưng mỗi xe chỉ có 1 người lái
+BR-32,coco-000000068093,68093,000000068093.jpg,false,1 phụ nữ ngồi trên xe mô tô đỗ trên bãi cỏ người đàn ông đứng phía sau
+BR-33,coco-000000455624,455624,000000455624.jpg,false,1 tay đua lái mô tô cổ một mình trên đường đua
+BR-34,coco-000000244833,244833,000000244833.jpg,false,Xe mô tô trưng bày trong khán phòng không có người lái
+BR-35,coco-000000142324,142324,000000142324.jpg,true,3 người (nam lái trẻ em phía trước nữ mặc sari phía sau) đi cùng trên 1 xe scooter trên phố
+BR-36,coco-000000299887,299887,000000299887.jpg,false,1 người đàn ông ngồi trên xe mô tô đỗ trong sân nhà người phụ nữ đứng cạnh chụp ảnh
+BR-37,coco-000000255536,255536,000000255536.jpg,true,Dưới cầu vượt trên đường phố thấy rõ 2 người đi cùng trên 1 xe mô tô
+BR-38,coco-000000102411,102411,000000102411.jpg,true,2 người đội mũ bảo hiểm ngồi cùng trên 1 xe mô tô bên đường ven biển

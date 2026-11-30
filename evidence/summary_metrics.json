@@ -1,0 +1,22 @@
+{
+  "baseline": {
+    "k": 20,
+    "tp": 4,
+    "precision_at_k": 0.2,
+    "precision_pct": 20.0,
+    "distinct_scenes_in_topk": 20,
+    "distinct_scenes_in_tp": 4
+  },
+  "proposed": {
+    "k": 20,
+    "tp": 5,
+    "precision_at_k": 0.25,
+    "precision_pct": 25.0,
+    "distinct_scenes_in_topk": 20,
+    "distinct_scenes_in_tp": 5
+  },
+  "delta_pp": 5.0,
+  "overlap_count": 2,
+  "total_unique_reviewed": 38,
+  "total_distinct_scenes": 38
+}
