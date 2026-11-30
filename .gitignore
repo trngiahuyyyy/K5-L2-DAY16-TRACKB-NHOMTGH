@@ -1,0 +1,16 @@
+# Raw datasets & model weights (do not commit to GitHub)
+data/
+*.pt
+*.pth
+*.npy
+*.zip
+
+# Blind-review contact sheets containing NoDerivs images (share_allowed=no)
+evidence/blind_review/sheet_*.png
+
+# Python / OS artifacts
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+Thumbs.db

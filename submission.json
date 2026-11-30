@@ -1,0 +1,22 @@
+{
+  "schema": "day16-codex-v1",
+  "group_id": "49",
+  "track": "B",
+  "status": "completed",
+  "protocol": {
+    "pool": "coco-val2017-v1",
+    "evaluation_unit": "image",
+    "baseline": {
+      "name": "Lọc theo metadata COCO (motorcycle và >=2 person) + chọn ngẫu nhiên",
+      "seed": 49
+    },
+    "proposed": {
+      "name": "Truy hồi 2 tầng CLIP ViT-B/32 (ưu tiên recall) + YOLO11n xác minh hình học đồng cưỡi và rerank vùng cắt",
+      "seed": null
+    },
+    "split_rule": "Chốt kho 5.000 ảnh COCO 2017 val trước khi tìm kiếm; baseline dùng metadata đối tượng của kho, proposed chỉ dùng ảnh thô (không truy cập nhãn gốc COCO). Kiểm thủ công theo quy trình blind review (xáo trộn và ẩn tên phương pháp).",
+    "verification_rule": "Xem từng ảnh và xác minh: (1) khung cảnh ngoài trời/đường phố thực tế (loại tranh vẽ, áp phích, triển lãm trong nhà, sân rừng), (2) có ít nhất 1 xe máy/scooter 2 bánh (loại xe đạp và ATV 4 bánh), (3) thấy rõ từ 2 người trở lên đang cùng ngồi trên cùng 1 chiếc xe đó (loại người đứng cạnh xe đỗ, 2 xe chạy riêng biệt, hoặc bị che khuất không xác nhận được).",
+    "k": 20,
+    "scenario": "Người đi xe máy chở từ 2 người trở lên trên cùng một chiếc xe trên đường phố."
+  }
+}
